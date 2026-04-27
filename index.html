@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Gunnu 💖</title>
+  <meta name="description" content="A cute birthday website for Gunnu, made with love by her sibling." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="floating-bg" aria-hidden="true">
+    <span>💖</span><span>🎀</span><span>✨</span><span>🌸</span><span>🎂</span>
+    <span>💗</span><span>🧸</span><span>💝</span><span>🌷</span><span>⭐</span>
+  </div>
+
+  <header class="hero">
+    <nav class="nav">
+      <a href="#home" class="logo">For Gunnu 🎀</a>
+      <div class="nav-links">
+        <a href="#memories">Memories</a>
+        <a href="#gallery">Photos</a>
+        <a href="#letter">Letter</a>
+      </div>
+    </nav>
+
+    <section id="home" class="hero-content">
+      <div class="hero-text">
+        <p class="eyebrow">Made with maximum sibling love</p>
+        <h1>Happy Birthday, <span>Gunnu</span> 💕</h1>
+        <p class="subtitle">
+          To my sister, my 3-years-older boss, my forever guide, my built-in best friend,
+          and the person who somehow makes every normal day feel special.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="btn primary" href="#letter">Read my note</a>
+          <a class="btn secondary" href="#gallery">See photos</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="cake">🎂</div>
+        <h2>Gunnu’s Day</h2>
+        <p>Today is all about smiles, photos, cake, and reminding you how loved you are.</p>
+        <button id="surpriseBtn" class="mini-btn">Click for surprise ✨</button>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section intro-section">
+      <div class="section-heading">
+        <p class="eyebrow">A tiny website for a big heart</p>
+        <h2>Why Gunnu is special</h2>
+      </div>
+
+      <div class="love-grid">
+        <article class="love-card">
+          <span>🌷</span>
+          <h3>She is caring</h3>
+          <p>You have this soft way of making people feel safe, seen, and loved.</p>
+        </article>
+
+        <article class="love-card">
+          <span>👑</span>
+          <h3>She is my 2nd ATM lol 💸</h3>
+          <p>Yeah i never never go on dates but I'm sure if i do go she'll be the one to fund me 😎</p>
+        </article>
+
+        <article class="love-card">
+          <span>🧸</span>
+          <h3>She is home</h3>
+          <p>No matter how much we tease each other, you are one of my favourite people.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="memories" class="section memories-section">
+      <div class="section-heading">
+        <p class="eyebrow">Tiny moments, forever memories</p>
+        <h2>Our sibling story</h2>
+      </div>
+
+      <div class="evidence-board">
+        <!-- SVG strings connecting items -->
+        <svg class="board-strings" viewBox="0 0 900 600" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M 180 120 Q 300 80 420 200" stroke="#c0392b" stroke-width="2" fill="none" stroke-dasharray="6,4" opacity="0.6"/>
+          <path d="M 420 200 Q 560 160 700 130" stroke="#c0392b" stroke-width="2" fill="none" stroke-dasharray="6,4" opacity="0.6"/>
+          <path d="M 180 120 Q 200 300 160 430" stroke="#c0392b" stroke-width="2" fill="none" stroke-dasharray="6,4" opacity="0.6"/>
+          <path d="M 700 130 Q 720 280 680 430" stroke="#c0392b" stroke-width="2" fill="none" stroke-dasharray="6,4" opacity="0.6"/>
+          <path d="M 160 430 Q 310 500 450 450" stroke="#c0392b" stroke-width="2" fill="none" stroke-dasharray="6,4" opacity="0.6"/>
+          <path d="M 450 450 Q 580 500 680 430" stroke="#c0392b" stroke-width="2" fill="none" stroke-dasharray="6,4" opacity="0.6"/>
+        </svg>
+
+        <!-- Pin 1 - top left photo -->
+        <div class="board-item photo-pin" style="top: 4%; left: 2%; --rot: -4deg;">
+          <div class="pin-head"></div>
+          <div class="polaroid">
+            <img src="assets/photos/gunnu1.jpg" alt="Gunnu with award" />
+            <p>Queen energy 👑</p>
+          </div>
+        </div>
+
+        <!-- Pin 2 - top center sticky note -->
+        <div class="board-item sticky-pin" style="top: 2%; left: 36%; --rot: 2deg; --sticky-color: #fef08a;">
+          <div class="pin-head"></div>
+          <div class="sticky-note" style="background: #fef08a;">
+            <p>Thank you for being part of</p>
+            <p>all my successes</p>
+            <p><strong>and failures 💛</strong></p>
+          </div>
+        </div>
+
+        <!-- Pin 3 - top right photo -->
+        <div class="board-item photo-pin" style="top: 3%; right: 2%; --rot: 5deg;">
+          <div class="pin-head"></div>
+          <div class="polaroid">
+            <img src="assets/photos/gunnu2.jpg" alt="Gunnu posing" />
+            <p>Main character 💙</p>
+          </div>
+        </div>
+
+        <!-- Pin 4 - middle left sticky -->
+        <div class="board-item sticky-pin" style="top: 38%; left: 1%; --rot: -3deg; --sticky-color: #86efac;">
+          <div class="pin-head"></div>
+          <div class="sticky-note" style="background: #86efac;">
+            <p>Annoying you is my priority in my free time.</p>
+            <p>Recording you while you're sleep talking is the second 😴🎙️</p>
+          </div>
+        </div>
+
+        <!-- Pin 5 - middle right photo -->
+        <div class="board-item photo-pin" style="top: 36%; right: 3%; --rot: -3deg;">
+          <div class="pin-head"></div>
+          <div class="polaroid">
+            <img src="assets/photos/gunnu3.jpg" alt="Gunnu in purple" />
+            <p>Gorgeous 💜</p>
+          </div>
+        </div>
+
+        <!-- Pin 6 - bottom left photo -->
+        <div class="board-item photo-pin" style="bottom: 3%; left: 3%; --rot: 4deg;">
+          <div class="pin-head"></div>
+          <div class="polaroid">
+            <img src="assets/photos/gunnu4.jpg" alt="Gunnu in green" />
+            <p>Summer vibes 🌿</p>
+          </div>
+        </div>
+
+        <!-- Pin 7 - bottom center sticky -->
+        <div class="board-item sticky-pin" style="bottom: 2%; left: 35%; --rot: -2deg; --sticky-color: #f9a8d4;">
+          <div class="pin-head"></div>
+          <div class="sticky-note" style="background: #f9a8d4;">
+            <p>I wish you would become</p>
+            <p>the greatest</p>
+            <p><strong>graphic designer 🎨✨</strong></p>
+          </div>
+        </div>
+
+        <!-- Pin 8 - bottom right photo -->
+        <div class="board-item photo-pin" style="bottom: 4%; right: 2%; --rot: -5deg;">
+          <div class="pin-head"></div>
+          <div class="polaroid">
+            <img src="assets/photos/gunnu5.jpg" alt="Gunnu in pink suit" />
+            <p>Prettiest sister 🌸</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery-section">
+      <div class="section-heading">
+        <p class="eyebrow">Some of our beloved memories.❤️</p>
+        <h2>Photo corner</h2>
+        <p class="helper-text">Some of our beloved memories.❤️</p>
+      </div>
+
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <img src="assets/photos/a%20very%20good%20photo%20of%20us.jpg" alt="A very good photo of us" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="photo-placeholder">Add Photo 1</div>
+          <figcaption>Favourite smile 💕</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="assets/photos/Dancing%20queen%20Y%27all.jpg" alt="Dancing queen Y'all" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="photo-placeholder">Add Photo 2</div>
+          <figcaption>Dancing Queen Y'all 💃</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="assets/photos/I%20am%20putting%20a%20tiara%20on%20her.jpg" alt="I am putting a tiara on her" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="photo-placeholder">Add Photo 3</div>
+          <figcaption> Princess VANISHA 👑</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="assets/photos/Juat%20a%20ald%20nostalgic%20photo.jpg" alt="Just a nostalgic photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="photo-placeholder">Add Photo 4</div>
+          <figcaption>Nostalgic photo Lol 🪬</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="assets/photos/My%202%20ATM%20%28my%202%20sisters%29.jpg" alt="My 2 ATM (my 2 sisters)" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="photo-placeholder">Add Photo 5</div>
+          <figcaption>Me with my 2 ATM's 🎀</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="assets/photos/When%20i%27m%20eating%20waffle%20with%20her%20money.jpg" alt="When I'm eating waffle with her money" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="photo-placeholder">Add Photo 6</div>
+          <figcaption>Waffle with her money feels different 🧇</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="letter" class="section letter-section">
+      <div class="letter-card">
+        <p class="eyebrow">A small note</p>
+        <h2>Dear Gunnu,</h2>
+        <p>
+          Happy Birthday to the sister who has been there before I even understood what having
+          a sibling means. You are three years older than me, but honestly, that gap has always
+          felt like a blessing because I got someone to look up to, fight with, laugh with,
+          and learn from.
+        </p>
+        <p>
+          Thank you for being my sister, my secret support system, and sometimes my unpaid life advisor.
+          I may not say it every day, but you matter to me more than you know(Hawa me mat urd jana sunke).
+        </p>
+        <p>
+          I hope this year gives you more happiness, more confidence, more love, and a lot of moments
+          that make you smile randomly. You deserve all of it.
+        </p>
+        <p class="signature">With love,<br>Sambhav 💖</p>
+      </div>
+    </section>
+
+    <section class="section wishes-section">
+      <div class="section-heading">
+        <p class="eyebrow">Birthday wishes</p>
+        <h2>For your new year</h2>
+      </div>
+
+      <div class="wish-box">
+        <button class="wish active">More smiles</button>
+        <button class="wish">More wins</button>
+        <button class="wish">More peace</button>
+        <button class="wish">More cake</button>
+      </div>
+
+      <p id="wishText" class="wish-text">
+        May this year bring you the kind of happiness that stays quietly in your heart.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made for Gunnu with love, teasing, and birthday magic 💗</p>
+  </footer>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="On Melancholy Hill.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
